@@ -1,6 +1,21 @@
 <<<<<<< HEAD
 # ShopVibe — eCommerce Frontend
 
+## Project overview
+
+### Problem
+
+Shoppers need a consistent way to browse products and inspect details on smaller screens.
+
+### Architecture
+
+A responsive HTML, CSS and JavaScript frontend uses reusable design tokens and separate listing and product detail pages.
+
+### Impact
+
+Provides a reusable storefront interface with search and product browsing.
+
+
 A pixel-perfect, desktop-optimised eCommerce site built with **HTML5, CSS3, and Vanilla JavaScript**.
 
 ---
